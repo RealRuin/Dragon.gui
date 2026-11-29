@@ -194,7 +194,7 @@ function library:CreateWindow(options)
                 t3.Font = Enum.Font.Gotham
                 t3.TextSize = 13
                 t3.BorderSizePixel = 0
-                f4.Size = f4.Size + UDim2.new(0,0,0,16)
+                f4.Size = f4.Size + UDim2.new(0,0,0,21)
                 for _, move in pairs(f3:GetChildren()) do
                     if move:IsA("Frame") and move.Position.X.Offset == f4.Position.X.Offset then
                         if move.Position.Y.Offset > f4.Position.Y.Offset then
@@ -242,7 +242,7 @@ function library:CreateWindow(options)
                 t4.Activated:Connect(function()
                     options.Callback()
                 end)
-                f4.Size = f4.Size + UDim2.new(0,0,0,16)
+                f4.Size = f4.Size + UDim2.new(0,0,0,21)
                 for _, move in pairs(f3:GetChildren()) do
                     if move:IsA("Frame") and move.Position.X.Offset == f4.Position.X.Offset then
                         if move.Position.Y.Offset > f4.Position.Y.Offset then
