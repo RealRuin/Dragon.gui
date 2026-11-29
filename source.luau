@@ -173,12 +173,12 @@ function library:CreateWindow(options)
                         end
                     end
                 end
-                local elementOffset = 5
+                local elementOffset = 0
                 local t3 = Instance.new("TextLabel",f4)
                 t3.BackgroundTransparency = 1
-                t3.Size = UDim2.new(0,175,0,16)
+                t3.Size = UDim2.new(1,-10,0,16)
                 for _, element in pairs(f4:GetChildren()) do
-                    elementOffset += 16
+                    elementOffset += 21
                 end
                 elementOffset += -16
                 t3.Position = UDim2.new(0,5,0,elementOffset)
@@ -225,9 +225,9 @@ function library:CreateWindow(options)
                 end
                 local t4 = Instance.new("TextButton",f4)
                 t4.Size = UDim2.new(1,-10,0,16)
-                local btnPos = 5
+                local btnPos = 0
                 for _, element in pairs(f4:GetChildren()) do
-                    btnPos += 16
+                    btnPos += 21
                 end
                 btnPos += -16
                 t4.Position = UDim2.new(0,5,0,btnPos)
