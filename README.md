@@ -24,3 +24,9 @@ Creating Labels:
 ```luau
 local label = section:CreateLabel({Text = "Example",Align = "Left"})
 ```
+Creating Buttons:
+```luau
+local button = section:CreateButton({Name = "PrintButton",Callback = function()
+    print("Hello world!")
+end})
+```
