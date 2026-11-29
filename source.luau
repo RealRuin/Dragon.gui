@@ -238,6 +238,7 @@ function library:CreateWindow(options)
                 t4.TextSize = 13
                 t4.Font = Enum.Font.Gotham
                 t4.TextColor3 = Color3.new(1,1,1)
+                t4.AutoButtonColor = false
                 t4.Activated:Connect(function()
                     options.Callback()
                 end)
